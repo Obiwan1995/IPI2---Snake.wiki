@@ -1,6 +1,6 @@
-**SNAKE WIKI**
+# **SNAKE WIKI**
 
-_Pour utiliser GIT_
+## _Pour utiliser GIT_
 
 1. Depuis votre ordinateur sur Linux, lancez la commande `sudo apt-get install git-core`, entrez votre mot de passe et laissez tourner
 
@@ -11,7 +11,7 @@ _Pour utiliser GIT_
 4. Puis lancez la commande `git config --global user.email "votre_mail@example.com"` en mettant l'email avec lequel vous vous êtes inscrit sur Github (cela permet de vous identifier)
 
 
-Une fois que cela est fait, vous avez plusieurs commandes de base:
+### Une fois que cela est fait, vous avez plusieurs commandes de base:
 
 - `git pull` pour mettre à jour votre dossier en fonction du code des autres
 - `git add <fichier>` pour ajouter un nouveau fichier au répertoire Github

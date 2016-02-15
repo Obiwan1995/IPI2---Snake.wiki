@@ -1,0 +1,20 @@
+Welcome to the IPI2---Snake wiki!
+
+**Pour utiliser GIT **
+
+1. Depuis votre ordinateur sur Linux, lancez la commande `sudo apt-get install git-core`, entrez votre mot de passe et laissez tourner
+
+2. Une fois git installé, créez un dossier dans lequel vous aurez le code du projet
+
+3. Lancez la commande `git clone https://github.com/Obiwan1995/IPI2---Snake`, ce qui aura pour effet de ramener le code de Github sur votre ordinateur
+
+4. Puis lancez la commande `git config --global user.email "votre_mail@example.com"` en mettant l'email avec lequel vous vous êtes inscrit sur Github (cela permet de vous identifier)
+
+
+Une fois que cela est fait, vous avez plusieurs commandes de base:
+
+- `git pull` pour mettre à jour votre dossier en fonction du code des autres
+- `git add <fichier>` pour ajouter un nouveau fichier au répertoire Github
+- `git commit -m "Commit message"` pour valider les changements effectués
+- `git push` pour envoyer vos fichiers sur Github
+

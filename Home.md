@@ -1,6 +1,6 @@
-Welcome to the IPI2---Snake wiki!
+**SNAKE WIKI**
 
-**Pour utiliser GIT **
+_Pour utiliser GIT_
 
 1. Depuis votre ordinateur sur Linux, lancez la commande `sudo apt-get install git-core`, entrez votre mot de passe et laissez tourner
 

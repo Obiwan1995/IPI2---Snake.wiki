@@ -15,6 +15,8 @@
 
 - `git pull` pour mettre à jour votre dossier en fonction du code des autres
 - `git add <fichier>` pour ajouter un nouveau fichier au répertoire Github
-- `git commit -m "Commit message"` pour valider les changements effectués
-- `git push` pour envoyer vos fichiers sur Github
+- `git commit -am "Commit message"` pour valider les changements effectués
+- `git push` pour envoyer vos fichiers sur Github (vous devez entrer votre nom d'utilisateur et votre mot de passe à chaque fois)
+****
+Faites des commits uniquement lorsque votre code fonctionne, il n'est pas nécessaire d'en faire tout le temps
 

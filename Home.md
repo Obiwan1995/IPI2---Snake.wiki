@@ -21,4 +21,5 @@
 - `git push` pour envoyer vos fichiers sur Github (vous devez entrer votre nom d'utilisateur et votre mot de passe à chaque fois)
 
 **Faites des commits uniquement lorsque votre code fonctionne, il n'est pas nécessaire d'en faire tout le temps**
+**Il faut faire un commit ET un push pour que vos modifications soient prises en compte et puissent apparaître chez tout le monde**
 

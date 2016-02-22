@@ -18,6 +18,7 @@
 - `git rm <fichier>` pour supprimer un fichier du répertoire (ne faites pas 'clic droit' , 'supprimer' !)
 - `git mv <fichier à renommer> <nouveau nom>` pour renommer un fichier (ne faites pas 'clic droit', 'renommer' !)
 - `git commit -am "Commit message"` pour valider les changements effectués (Mettez TOUT LE TEMPS un message svp)
+- `git commit -a` affiche une fenêtre si vous voulez mettre un commentaire plus long
 - `git push` pour envoyer vos fichiers sur Github (vous devez entrer votre nom d'utilisateur et votre mot de passe à chaque fois)
 
 **Faites des commits uniquement lorsque votre code fonctionne, il n'est pas nécessaire d'en faire tout le temps**  

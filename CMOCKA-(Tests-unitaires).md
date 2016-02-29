@@ -4,6 +4,7 @@ Nous avons une libraire appelée cmocka qui nous permet de lancer des tests unit
 
 ##Pour installer la librairie##
 1. Lancer la commande `sudo apt-get install libcmocka-dev`
+2. Lancer la commande `export LD_LIBRARY_PATH=/usr/local/lib:${LD_LIBRARY_PATH} >> ~/.bashrc`
 
 
 ##Pour lancer le test##

@@ -1,4 +1,5 @@
 #Pour pouvoir lancer les tests unitaires#
+#Ne fonctionne pas encore, ne lancez pas ces commandes#
 
 Nous avons une libraire appelée cmocka qui nous permet de lancer des tests unitaires sur des fichiers C. La librairie affiche si les tests sont passés ou non et affiche une erreur si le test a produit une erreur.
 
